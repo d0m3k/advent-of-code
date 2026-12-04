@@ -1,6 +1,6 @@
 package y2021.day3;
 
-import day1.SonarIncreases;
+import y2021.day1.SonarIncreases;
 
 import java.io.BufferedReader;
 import java.io.IOException;
