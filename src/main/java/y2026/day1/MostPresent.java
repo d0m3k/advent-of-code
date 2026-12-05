@@ -12,7 +12,10 @@ public class MostPresent {
                 .collect(Collectors.toMap(key -> key, value -> 1, Integer::sum));
         System.out.println(oftennessMap);
         return oftennessMap.entrySet().stream()
-                .sorted(Map.Entry.comparingByValue(Comparator.reverseOrder()))
+                .sorted(Map.Entry.comparingByValue(
+                        Comparator.reverseOrder() // secret of top/bottom!
+                                )
+                )
                 .limit(3)
                 .map(Map.Entry::getKey)
                 .reduce(1, (a,b) -> a*b);
